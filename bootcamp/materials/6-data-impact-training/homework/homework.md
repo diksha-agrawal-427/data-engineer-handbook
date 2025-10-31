@@ -15,3 +15,4 @@ In order to make sure your dashboard is publicly accessible to anyone without re
 -  Click on "File" in the menu.
 -  Select "Public" and then "Save to Tableau Public As…" if they are not already saved to Tableau Public.
 -  Once the dashboards are saved to Tableau Public, you will receive a proper URL from Tableau Public that starts with "https://public.tableau.com/views/".
+

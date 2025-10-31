@@ -3,10 +3,11 @@ from chispa.dataframe_comparer import *
 from ..jobs.team_vertex_job import do_team_vertex_transformation
 from collections import namedtuple
 
+# creating the schema
 TeamVertex = namedtuple("TeamVertex", "identifier type properties")
 Team = namedtuple("Team", "team_id abbreviation nickname city arena yearfounded")
 
-
+#creating input data
 def test_vertex_generation(spark):
     input_data = [
         Team(1, "GSW", "Warriors", "San Francisco", "Chase Center", 1900),
